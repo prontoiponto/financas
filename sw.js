@@ -1,5 +1,5 @@
 // Funciona sem internet: abre a última versão guardada; com internet, busca a nova primeiro.
-const V = 'financas-2128a2bc4052';
+const V = 'financas-a7fa89a8a3e2';
 const FONTES = 'financas-fontes';
 const BASE = ['./', 'manifest.webmanifest', 'icone-180.png', 'icone-192.png', 'icone-512.png'];
 
